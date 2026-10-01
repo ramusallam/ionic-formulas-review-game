@@ -39,6 +39,10 @@ for(const face of [...d.FACES_S1,...d.FACES_S2,...d.FACES_S3]){
 
 assert.match(html,/function selectChoice\(i\)/,'Choices must be selectable');
 assert.match(html,/aria-pressed=/,'Choices must expose selected state');
+assert.match(html,/id="reveal-btn"[^>]*disabled/,'Chemistry reveal must stay disabled until a choice is selected');
+assert.match(html,/sessionStorage\.setItem\(GAME_KEY/,'In-round progress must survive a reload');
+assert.match(html,/class="play-dashboard"/,'Scores and timer must share one compact control dock');
+assert.doesNotMatch(html,/Widen the sliver|Widen in/,'Face questions should keep one simple reveal action');
 assert.match(html,/prefers-reduced-motion/,'Reduced motion must be supported');
 assert.match(html,/button:focus-visible/,'Keyboard focus must be visible');
 assert.doesNotMatch(html,/[✅❌🔥⚡🧪📝]/u,'UI must not use emoji icons');

@@ -214,9 +214,6 @@
   .sliver{width:100%;height:210px;border-radius:14px;background-color:#1C1917;background-repeat:no-repeat;margin-top:18px;box-shadow:inset 0 0 0 1px rgba(0,0,0,0.08)}
   .face-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
   .face-tools .hint{font-size:0.84rem;color:var(--warm)}
-  .widen{background:var(--cream);color:var(--warm);border:1px solid var(--line);padding:8px 14px;border-radius:9px;font-size:0.82rem;font-weight:700;cursor:pointer;font-family:var(--font-sans)}
-  .widen:hover{background:#efe9dd}
-  .widen:disabled{opacity:.45;cursor:default}
   .sliver.animate{transition:background-size .5s ease,background-position .5s ease}
   .face-reveal{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:28px;align-items:center;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:18px;box-shadow:var(--sh-md);padding:28px;margin-bottom:18px;animation:fadeUp .35s ease-out}
   @media(max-width:700px){.face-reveal{grid-template-columns:1fr}}
@@ -228,6 +225,77 @@
   .face-credit{margin-top:12px;font-size:0.7rem;color:var(--warm-muted)}
   .app-foot{text-align:center;padding:26px 20px 40px;color:var(--warm-muted);font-family:var(--font-mono);font-size:9.5px;letter-spacing:0.1em}
   @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+  /* Simplified shared review-game layout */
+  .hero{padding:36px 30px 72px}
+  .hero h1{font-size:clamp(2rem,4vw,2.45rem);line-height:1.05;margin:8px 0 10px}
+  .hero p{font-size:.95rem;max-width:520px}
+  .hero .badges{margin-top:15px;gap:8px}
+  .cards{gap:18px;margin-top:-42px}
+  .sec-card{border-radius:16px;cursor:default}
+  .sec-card:hover{transform:translateY(-3px)}
+  .sec-card .top{padding:17px 20px 11px}
+  .sec-card h2{font-size:1.24rem;margin:6px 0 3px}
+  .sec-card .desc{font-size:.82rem;min-height:38px}
+  .sec-card .foot{padding:0 20px 16px}
+  .sec-card .go{min-height:44px;padding:9px;font-size:.9rem}
+  .menu-note{font-size:.75rem;margin:16px 0 22px}
+  .score-mount{margin:16px 0}
+  .team{padding:8px 6px 10px;gap:4px}
+  .team-lead-chip{top:6px;right:6px;font-size:8px;padding:2px 6px}
+  .team-score{font-size:1.7rem}
+  .team-btns button{width:44px;height:44px}
+  .play-head{padding:8px 24px;flex-wrap:nowrap}
+  .play-dashboard{max-width:1140px;margin:12px auto 0;padding:0 26px;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:14px;align-items:stretch}
+  .play-dashboard .score-mount{margin:0}
+  .stage{max-width:1140px;margin:12px auto 28px;padding:0 26px}
+  .timer-panel{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh-md);padding:10px 12px;display:flex;flex-direction:column;justify-content:center}
+  .timer-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+  .timer-label{font-family:var(--font-mono);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--warm-muted)}
+  .timer-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0 0}
+  .timer-row select,.timer-row button{min-height:44px;padding:6px 8px;font-size:.78rem}
+  .back,.sb-tools select,.sb-tools .reset{min-height:44px}
+  .timer-bar{height:7px;margin:0}
+  .timer-num{font-size:1.55rem;line-height:1;margin:0}
+  .card{border-radius:16px;padding:22px 24px 20px;margin-bottom:12px}
+  .q-badges{margin-bottom:10px}
+  .q-text{font-size:1.24rem;line-height:1.35}
+  .q-text.chem{font-size:1.14rem}
+  .whiteboard-hint{margin-top:12px;padding:8px 11px;font-size:.78rem}
+  .choices{gap:9px;margin-top:14px}
+  .choice{min-height:58px;padding:11px 13px;gap:10px;font-size:.94rem}
+  .choice .ltr{width:30px;height:30px;font-size:.85rem}
+  .reveal{padding:20px 22px;margin-bottom:12px}
+  .sol{font-size:.92rem;line-height:1.55}
+  .visual{gap:14px;margin:4px 0 12px;padding:12px}
+  .controls{gap:10px;margin-top:4px}
+  .btn{min-height:44px;padding:10px 24px;border-radius:10px;font-size:.9rem}
+  .btn:disabled{background:var(--line-soft);color:var(--warm-muted);cursor:not-allowed;transform:none}
+  .card.chem-mc .choice{font-size:1rem}
+  .trivia-cat{margin-bottom:9px}
+  .sliver{height:190px;margin-top:12px}
+  .face-hint{font-size:.78rem;color:var(--warm);margin-top:9px}
+  .face-reveal{grid-template-columns:minmax(0,240px) 1fr;gap:22px;border-radius:16px;padding:20px;margin-bottom:12px}
+  .face-name{font-size:1.65rem;margin:5px 0 3px}
+  .face-fact{margin-top:12px;padding:11px 13px;font-size:.9rem;line-height:1.5}
+  @media(max-width:800px){
+    .play-dashboard{grid-template-columns:1fr;padding:0 18px}
+    .stage{padding:0 18px}
+  }
+  @media(max-width:680px){
+    .sb-teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr))}
+    .team{padding:9px 4px 11px;border-top:1px solid var(--line-soft)}
+    .team+.team{border-left:none}
+    .team-btns button{width:44px;height:44px}
+    .team-btns svg{width:15px;height:15px}
+  }
+  @media(max-width:520px){
+    .hero{padding:30px 20px 62px}
+    .wrap{padding:0 14px}
+    .play-head{padding:8px 14px}
+    .play-title small{max-width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .card{padding:18px 16px 16px}
+    .q-text.chem{font-size:1.08rem}
+  }
 </style>
 </head>
 <body>
@@ -259,62 +327,65 @@
 <!-- ============ MENU ============ -->
 <div id="menu-view" class="view active">
   <div class="hero">
-    <div class="kicker">Cycle 2 &middot; Follows the Ionic Formulas App (2b)</div>
+    <div class="kicker">Unit 2 &middot; Ionic Formulas</div>
     <h1>Ionic Formulas<br>Review Game</h1>
-    <p>Three rounds. Ten questions each. Chemistry and Name That Face, back to back. Work it out as a team before the reveal.</p>
+    <p>Choose as a team. Commit to an answer. Then reveal.</p>
     <div class="badges">
-      <span>3 ROUNDS</span><span>10 QUESTIONS EACH</span><span>2:00 PER QUESTION</span><span>1-5 TEAMS</span>
+      <span>3 ROUNDS</span><span>10 EACH</span><span>CHEM + FACES</span>
     </div>
   </div>
 
   <div class="wrap">
     <div class="cards" id="section-cards"></div>
     <div class="score-mount" id="score-menu"></div>
-    <div class="menu-note">Press F for fullscreen &middot; scores save on this device &middot; every other question is Name That Face</div>
+    <div class="menu-note">Press F for fullscreen. Scores save on this device.</div>
   </div>
 </div>
 
 <!-- ============ PLAY VIEW (reused for all 3 rounds) ============ -->
 <div id="play-view" class="view">
   <div class="play-head">
-    <button class="back" onclick="goMenu()">&larr; Rounds</button>
+    <button class="back" onclick="goMenu()">Rounds</button>
     <div class="play-title" id="play-title">Round<small id="play-sub">SKILL</small></div>
     <div class="counter" id="counter">1 / 10</div>
   </div>
 
-  <div class="wrap"><div class="score-mount" id="score-play"></div></div>
+  <div class="play-dashboard">
+    <div class="score-mount" id="score-play"></div>
+    <div class="timer-panel">
+      <div class="timer-head">
+        <span class="timer-label">Timer</span>
+        <div class="timer-num" id="timer-num" aria-live="off">2:00</div>
+      </div>
+      <div class="timer-bar" aria-hidden="true"><div class="timer-fill" id="timer-fill"></div></div>
+      <div class="timer-row">
+        <select id="timer-len" aria-label="Timer length" onchange="rememberLen();resetTimer()">
+          <option value="30">0:30</option>
+          <option value="60">1:00</option>
+          <option value="90">1:30</option>
+          <option value="120" selected>2:00</option>
+          <option value="150">2:30</option>
+          <option value="180">3:00</option>
+        </select>
+        <button id="pause-btn" onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Restart</button>
+      </div>
+    </div>
+  </div>
 
   <div class="stage">
-    <div class="timer-row">
-      <label>Timer</label>
-      <select id="timer-len" onchange="rememberLen();resetTimer()">
-        <option value="30">0:30</option>
-        <option value="60">1:00</option>
-        <option value="90">1:30</option>
-        <option value="120" selected>2:00</option>
-        <option value="150">2:30</option>
-        <option value="180">3:00</option>
-      </select>
-      <button id="pause-btn" onclick="pauseTimer()">Pause</button>
-      <button onclick="resetTimer()">Restart</button>
-    </div>
-    <div class="timer-bar"><div class="timer-fill" id="timer-fill"></div></div>
-    <div class="timer-num" id="timer-num">2:00</div>
-
     <!-- question -->
-    <div id="q-stage"></div>
+    <div id="q-stage" tabindex="-1"></div>
     <div class="controls" id="q-controls"></div>
 
     <!-- reveal -->
-    <div id="reveal-stage" style="display:none"></div>
+    <div id="reveal-stage" tabindex="-1" aria-live="polite" style="display:none"></div>
     <div class="controls" id="reveal-controls" style="display:none">
-      <button class="btn btn-ghost" onclick="backToQuestion()">&larr; Back</button>
-      <button class="btn btn-primary" id="next-btn" onclick="nextQuestion()">Next &rarr;</button>
+      <button class="btn btn-ghost" onclick="backToQuestion()">Back</button>
+      <button class="btn btn-primary" id="next-btn" onclick="nextQuestion()">Next</button>
     </div>
   </div>
 </div>
-
-<div class="app-foot">IONIC FORMULAS REVIEW GAME &middot; BONDS &middot; THE FOUR MOVES &middot; POLYATOMICS &middot; NAME THAT FACE &middot; SPARK LEARNING</div>
 
 <script>
 /* =========================================================================
@@ -625,9 +696,9 @@ function interleave(chem,faces){
   const out=[]; for(let i=0;i<5;i++){ out.push(chem[i]); out.push(faces[i]); } return out;
 }
 const SECTIONS = [
-  { title:'Round 1 · Give & Take', short:'IONIC BONDS · IONS', desc:'Predicting charges, electron transfer, and why ionic compounds conduct.', items:interleave(CHEM_S1,FACES_S1) },
-  { title:'Round 2 · Drop or Switch', short:'THE FOUR MOVES · ROMAN NUMERALS', desc:'Drop or switch the numbers for binary formulas, plus transition metals that need a Roman numeral.', items:interleave(CHEM_S2,FACES_S2) },
-  { title:'Round 3 · The Full Stack', short:'POLYATOMIC IONS · PARENTHESES', desc:'Polyatomic ions, the parentheses decision, and problems that use everything at once.', items:interleave(CHEM_S3,FACES_S3) },
+  { title:'Round 1 · Give & Take', short:'IONIC BONDS · IONS', desc:'Predict charges, electron transfer, and conductivity.', items:interleave(CHEM_S1,FACES_S1) },
+  { title:'Round 2 · Drop or Switch', short:'FOUR MOVES · ROMAN NUMERALS', desc:'Build binary formulas and name transition-metal compounds.', items:interleave(CHEM_S2,FACES_S2) },
+  { title:'Round 3 · The Full Stack', short:'POLYATOMICS · PARENTHESES', desc:'Decide when a polyatomic ion needs parentheses.', items:interleave(CHEM_S3,FACES_S3) },
 ];
 
 /* =========================================================================
@@ -645,16 +716,16 @@ function scoreboardHTML(){
   const max=Math.max(0,...scoreState.teams.map(t=>t.score));
   let h='<div class="scoreboard"><div class="sb-top">';
   h+='<div class="sb-title">'+SB_ICON_TROPHY+'Scoreboard</div>';
-  h+='<div class="sb-tools"><select onchange="setTeams(this.value)" title="Number of teams">';
+  h+='<div class="sb-tools"><select onchange="setTeams(this.value)" aria-label="Number of teams">';
   for(let n=1;n<=5;n++) h+='<option value="'+n+'"'+(scoreState.teams.length===n?' selected':'')+'>'+n+(n===1?' team':' teams')+'</option>';
   h+='</select><button class="reset" onclick="resetScores()">Reset</button></div></div>';
   h+='<div class="sb-teams">';
   scoreState.teams.forEach((t,i)=>{
     const lead=t.score>0&&t.score===max;
     h+='<div class="team'+(lead?' leader':'')+'">';
-    h+='<span class="team-lead-chip">LEAD</span>';
+    if(lead) h+='<span class="team-lead-chip">LEAD</span>';
     h+='<input class="team-name" aria-label="Team '+(i+1)+' name" value="'+esc(t.name)+'" oninput="renameTeam('+i+',this.value)" onfocus="this.select()">';
-    h+='<div class="team-score">'+t.score+'</div>';
+    h+='<div class="team-score" aria-live="polite" aria-label="'+esc(t.name)+' score">'+t.score+'</div>';
     h+='<div class="team-btns"><button class="t-minus" onclick="subPt('+i+')" aria-label="Subtract a point">'+SB_ICON_MINUS+'</button><button class="t-plus" onclick="addPt('+i+')" aria-label="Add a point">'+SB_ICON_PLUS+'</button></div>';
     h+='</div>';
   });
@@ -679,27 +750,30 @@ function resetScores(){ if(!confirm('Reset all team scores to zero? (Names stay.
 /* =========================================================================
    NAVIGATION + PLAY FLOW
    ========================================================================= */
+const GAME_KEY='ifrg-round-v1';
 let curSection=0, curIndex=0;
 let curChoices=[], curAnswer=0, selectedChoice=-1;   // shuffled chem choices for the item on screen
 function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function saveRound(){ try{ sessionStorage.setItem(GAME_KEY,JSON.stringify({section:curSection,index:curIndex})); }catch(e){} }
+function clearRound(){ try{ sessionStorage.removeItem(GAME_KEY); }catch(e){} }
+function loadRound(){ try{ const s=JSON.parse(sessionStorage.getItem(GAME_KEY)); if(s&&s.section>=0&&s.section<SECTIONS.length&&s.index>=0&&s.index<10) return s; }catch(e){} return null; }
 function renderMenu(){
   const c=document.getElementById('section-cards');
   c.innerHTML=SECTIONS.map((s,i)=>`
-    <div class="sec-card" onclick="startSection(${i})">
+    <div class="sec-card">
       <div class="top">
         <div class="num">ROUND ${i+1}</div>
         <h2>${s.title.split('·')[1].trim()}</h2>
         <div class="desc">${s.desc}</div>
       </div>
       <div class="foot">
-        <div class="meta"><span>5 CHEM</span><span>5 FACES</span><span>${s.short.split('·')[0].trim()}</span></div>
-        <button class="go">Start Round ${i+1}</button>
+        <button class="go" onclick="startSection(${i})">Start Round ${i+1}</button>
       </div>
     </div>`).join('');
 }
 function showView(id){ document.querySelectorAll('.view').forEach(v=>v.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); renderScoreboards(); }
-function goMenu(){ stopTimer(); showView('menu-view'); }
-function startSection(i){ curSection=i; curIndex=0; showView('play-view'); renderQuestion(); }
+function goMenu(){ stopTimer(); clearRound(); showView('menu-view'); }
+function startSection(i){ curSection=i; curIndex=0; saveRound(); showView('play-view'); renderQuestion(); }
 
 function currentItem(){ return SECTIONS[curSection].items[curIndex]; }
 
@@ -707,7 +781,7 @@ function currentItem(){ return SECTIONS[curSection].items[curIndex]; }
 const timerPref={chem:'120',face:'30'};
 function rememberLen(){ const d=currentItem(); if(d) timerPref[d.type]=document.getElementById('timer-len').value; }
 
-// frame a photo inside a box: focus point (fx,fy) as fractions, zoom over a "cover" fit
+// Frame a photo inside a box: focus point (fx,fy) as fractions, zoom over a "cover" fit.
 function framePhoto(el,f,view){
   const [fx,fy,z]=view, cw=el.clientWidth, ch=el.clientHeight;
   const sc=Math.max(cw/f.w,ch/f.h)*z, iw=f.w*sc, ih=f.h*sc;
@@ -716,36 +790,10 @@ function framePhoto(el,f,view){
   el.style.backgroundSize=`${iw}px ${ih}px`;
   el.style.backgroundPosition=`${l}px ${t}px`;
 }
-// Harder faces: slivers start 1.5x tighter, each widen only opens up a little,
-// and the Widen button stays locked for WIDEN_WAIT seconds after the face
-// appears and after every widen, so teams have to guess before they get help.
-const SLIVER_TIGHTEN=1.5, WIDEN_FACTOR=1.3, WIDEN_MAX=2, WIDEN_WAIT=12;
-let widenStep=0, widenTimer=null;
-function sliverView(d){ const z=Math.max(1,d.s[2]*SLIVER_TIGHTEN/Math.pow(WIDEN_FACTOR,widenStep)); return [d.s[0],d.s[1],z]; }
-function lockWiden(){
-  clearInterval(widenTimer);
-  const btn=document.getElementById('widen-btn'); if(!btn) return;
-  let left=WIDEN_WAIT; btn.disabled=true; btn.textContent=`Widen in ${left}s`;
-  widenTimer=setInterval(()=>{
-    const b=document.getElementById('widen-btn');
-    if(!b){ clearInterval(widenTimer); return; }
-    left--;
-    if(left<=0){ clearInterval(widenTimer); b.disabled=false; b.textContent='Widen the sliver'; }
-    else b.textContent=`Widen in ${left}s`;
-  },1000);
-}
-function widenSliver(){
-  widenStep++;
-  const d=currentItem(), el=document.getElementById('sliver');
-  el.classList.add('animate');
-  framePhoto(el,d,sliverView(d));
-  if(widenStep>=WIDEN_MAX){ clearInterval(widenTimer); const b=document.getElementById('widen-btn'); b.disabled=true; b.textContent='No more widening'; }
-  else lockWiden();
-}
 window.addEventListener('resize',()=>{
   const d=currentItem(); if(!d||d.type!=='face') return;
   const sl=document.getElementById('sliver'), pt=document.getElementById('portrait');
-  if(sl&&sl.offsetParent) framePhoto(sl,d,sliverView(d));
+  if(sl&&sl.offsetParent) framePhoto(sl,d,d.s);
   if(pt&&pt.offsetParent) framePhoto(pt,d,d.r);
 });
 
@@ -769,23 +817,22 @@ function renderQuestion(){
       <div class="q-badges"><span class="lvl ${d.level==='Simple'?'simple':'challenge'}">${d.level.toUpperCase()}</span><span class="skill-tag">${d.skill}</span></div>
       <div class="q-text chem">${d.q}</div>
       <div class="choices" role="group" aria-label="Answer choices">${curChoices.map((c,i)=>`<button class="choice" type="button" aria-pressed="false" data-choice="${i}" onclick="selectChoice(${i})"><span class="ltr">${'ABCD'[i]}</span><span>${c}</span></button>`).join('')}</div>
-      <div class="whiteboard-hint"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Work it out on your whiteboard, then choose one letter as a team.</span></div>
+      <div class="whiteboard-hint"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Solve it together. Choose one answer.</span></div>
     </div>`;
-    qc.innerHTML=`<button class="btn btn-reveal" onclick="reveal()">Reveal the Answer</button>`;
+    qc.innerHTML=`<button class="btn btn-reveal" id="reveal-btn" onclick="reveal()" disabled>Choose an answer</button>`;
   } else {
-    widenStep=0;
     qs.innerHTML=`<div class="card face">
       <div class="brain-break">Name That Face</div>
       <div class="q-text">${d.prompt}</div>
       <div class="sliver" id="sliver" role="img" aria-label="A small sliver of a famous face"></div>
-      <div class="face-tools"><span class="hint">Write your guess down as a team.</span><button class="widen" id="widen-btn" onclick="widenSliver()">Widen the sliver</button></div>
+      <div class="face-hint">Guess as a team.</div>
     </div>`;
-    framePhoto(document.getElementById('sliver'),d,sliverView(d));
-    lockWiden();
+    framePhoto(document.getElementById('sliver'),d,d.s);
     qc.innerHTML=`<button class="btn btn-reveal" style="background:var(--amber);color:#fff" onclick="reveal()">Show the Whole Face</button>`;
   }
   document.getElementById('timer-len').value=timerPref[d.type];
   resetTimer();
+  requestAnimationFrame(()=>qs.focus({preventScroll:true}));
 }
 function selectChoice(i){
   selectedChoice=i;
@@ -794,10 +841,13 @@ function selectChoice(i){
     choice.classList.toggle('selected',selected);
     choice.setAttribute('aria-pressed',selected?'true':'false');
   });
+  const revealBtn=document.getElementById('reveal-btn');
+  if(revealBtn){ revealBtn.disabled=false; revealBtn.textContent='Reveal answer'; }
 }
 function reveal(){
-  stopTimer();
   const d=currentItem();
+  if(d.type==='chem'&&selectedChoice<0){ document.getElementById('reveal-btn')?.focus(); return; }
+  stopTimer();
   const rs=document.getElementById('reveal-stage');
   document.getElementById('q-controls').style.display='none';
   if(d.type==='chem'){
@@ -828,7 +878,8 @@ function reveal(){
   rs.style.display='';
   if(d.type==='face') framePhoto(document.getElementById('portrait'),d,d.r);
   const rc=document.getElementById('reveal-controls'); rc.style.display='flex';
-  document.getElementById('next-btn').textContent=(curIndex>=9)?'Finish Round →':'Next →';
+  document.getElementById('next-btn').textContent=(curIndex>=9)?'Finish round':'Next';
+  rs.focus({preventScroll:true});
   rs.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 function backToQuestion(){
@@ -839,7 +890,7 @@ function backToQuestion(){
   document.querySelectorAll('#q-stage .choice').forEach(c=>{ c.disabled=false; c.classList.remove('correct','wrong'); });
   startTimer();
 }
-function nextQuestion(){ if(curIndex>=9){ goMenu(); return; } curIndex++; renderQuestion(); }
+function nextQuestion(){ if(curIndex>=9){ goMenu(); return; } curIndex++; saveRound(); renderQuestion(); }
 
 /* =========================================================================
    TIMER
@@ -887,6 +938,8 @@ document.addEventListener('keydown',e=>{
 });
 renderMenu();
 renderScoreboards();
+const savedRound=loadRound();
+if(savedRound){ curSection=savedRound.section; curIndex=savedRound.index; showView('play-view'); renderQuestion(); }
 </script>
 </body>
 </html>
